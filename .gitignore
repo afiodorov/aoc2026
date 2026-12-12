@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ruff_cache/
+*.pyc
+# Puzzle inputs are per-user and not for redistribution
+input.txt
