@@ -23,7 +23,7 @@ and `p2.py` for part two.
 
 ## Running
 
-Puzzle inputs are not in the repo. Save yours as `pNN/input.txt`, then:
+My puzzle inputs are included as `pNN/input.txt`:
 
 ```bash
 python -m p03.main                  # part one, on p03/input.txt
@@ -40,8 +40,6 @@ make check             # run every part and compare with the known answers
 python check.py 3 10   # only some days
 ```
 
-The expected answers for the real inputs in `check.py` are for my inputs;
-yours will differ. Days without an `input.txt` are skipped, so the sample
-checks still run on a fresh clone.
+The expected answers in `check.py` are for the inputs in this repo.
 
 `make format` sorts imports and formats with `ruff`.
